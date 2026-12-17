@@ -1,230 +1,200 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gala CAM 2024</title>
-    <!-- Bootstrap CSS Local -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-        /* Aseguramos que los detalles estén ocultos inicialmente */
-        .detalle {
-            display: none; /* Oculta los detalles al cargar la página */
-            margin-top: 10px; /* Espacio entre el título y el detalle */
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="La Escuela de Música CAM te invita a la Gala Artística de Música Docta 2026, en el Auditorio del Liceo Artístico de Arica.">
+  <title>Gala Artística de Música Docta 2026 | Escuela CAM</title>
+  <link rel="canonical" href="https://galacam2026.netlify.app/">
+  <link rel="icon" href="img/logocam.jpg" type="image/jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="Escuela de Música CAM">
+  <meta property="og:title" content="Gala Artística de Música Docta 2026 | Escuela CAM">
+  <meta property="og:description" content="La Escuela de Música CAM te invita a la Gala Artística de Música Docta 2026, en el Auditorio del Liceo Artístico de Arica.">
+  <meta property="og:url" content="https://galacam2026.netlify.app/">
+  <meta property="og:image" content="https://galacam2026.netlify.app/img/logocam.jpg">
+  <meta property="og:image:width" content="1000">
+  <meta property="og:image:height" content="1000">
+  <meta property="og:image:alt" content="Logo de la Escuela de Música CAM">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gala Artística de Música Docta 2026 | Escuela CAM">
+  <meta name="twitter:description" content="La Escuela de Música CAM te invita a la Gala Artística de Música Docta 2026, en el Auditorio del Liceo Artístico de Arica.">
+  <meta name="twitter:image" content="https://galacam2026.netlify.app/img/logocam.jpg">
+  <meta name="twitter:image:alt" content="Logo de la Escuela de Música CAM">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style2.css" rel="stylesheet">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicEvent",
+      "name": "Gala Artística de Música Docta 2026",
+      "description": "La Escuela de Música CAM presenta su Gala Artística de Música Docta.",
+      "startDate": "2026-12-19T19:00:00-03:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Auditorio del Liceo Artístico",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Barros Arana 2201",
+          "addressLocality": "Arica",
+          "addressRegion": "Arica y Parinacota",
+          "addressCountry": "CL"
         }
-        .numero {
-        font-family: 'Amasis MT Pro', 'Times New Roman', serif;
-        font-style: italic;
+      },
+      "organizer": {
+        "@type": "EducationalOrganization",
+        "name": "Escuela de Música CAM",
+        "sameAs": [
+          "https://www.facebook.com/cam.arica.31",
+          "https://www.instagram.com/cam_arica/"
+        ]
+      }
     }
-    </style>
+  </script>
 </head>
-<body class="bg-dark">
-    <header class="bg-dark text-white text-center py-4 numero">
-        <div class="container d-flex align-items-center justify-content-center">
-            <img src="img/logocam.jpg" alt="Logo CAM" class="me-3" style="width: 80px; height: auto;">
-            <div>
-                <h1 class="m-0 fw-bold text-warning">Gala Escuela CAM 2024</h1>
-                <p class="m-0 text-white">¡Una noche inolvidable de música y talento!</p>
-            </div>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="navbar navbar-dark container py-3" aria-label="Navegación principal">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#inicio">
+        <img src="img/logocam.jpg" alt="Logo de la Escuela de Música CAM" class="brand-logo">
+        <span class="brand-name">Escuela de Música <strong>CAM</strong></span>
+      </a>
+      <a class="nav-program d-none d-sm-inline-flex" href="#programa">Ver programa <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <main id="contenido-principal" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="titulo-gala">
+      <span class="music-clef treble-clef" aria-hidden="true">𝄞</span>
+      <span class="music-clef bass-clef" aria-hidden="true">𝄢</span>
+      <span class="music-note note-one" aria-hidden="true">♪</span>
+      <span class="music-note note-two" aria-hidden="true">♫</span>
+      <span class="music-note note-three" aria-hidden="true">♩</span>
+      <span class="music-note note-four" aria-hidden="true">♪</span>
+      <div class="hero-content container text-center">
+        <p class="eyebrow">La Escuela de Música CAM te invita</p>
+        <h1 id="titulo-gala">Gala Artística<br><span>de Música Docta</span></h1>
+        <div class="gold-rule" aria-hidden="true"><span>✦</span></div>
+        <p class="invitation">Cada nota, un aprendizaje; cada melodía, un logro.</p>
+
+        <div class="countdown-section" aria-labelledby="countdown-title">
+          <p class="eyebrow">La música nos reúne</p>
+          <h2 id="countdown-title">Cuenta regresiva</h2>
+          <div class="countdown" id="cuentaRegresiva" role="timer" aria-label="Tiempo restante para el inicio de la gala">
+            <div class="countdown-unit"><strong id="dias">—</strong><span>días</span></div>
+            <span class="countdown-separator" aria-hidden="true">:</span>
+            <div class="countdown-unit"><strong id="horas">—</strong><span>horas</span></div>
+            <span class="countdown-separator" aria-hidden="true">:</span>
+            <div class="countdown-unit"><strong id="minutos">—</strong><span>minutos</span></div>
+            <span class="countdown-separator countdown-seconds-separator" aria-hidden="true">:</span>
+            <div class="countdown-unit countdown-seconds"><strong id="segundos">—</strong><span>segundos</span></div>
+          </div>
+          <p class="countdown-caption" id="mensajeCuenta" role="status" aria-live="polite">Nos vemos en el auditorio.</p>
         </div>
-    </header>
-    <main class="container my-4 bg-dark numero">
-        <h2 class="text-center mb-4 fw-bold text-warning">Programa</h2>
-        <ul class="list-group">
-            <!-- Elemento de la lista -->
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        1
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Bienvenida</p>
-                        <p class="mb-0 text-white detalle">Palabras del Director</p>
-                    </div>
-                </div>
-            </li>            
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        2
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Carla Hurtado - Piano</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Prelude in C Major </span>- Joan Sebastian Bach</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        3
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Vicente Pizarro - Guitarra</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Capricho Árabe </span>- Francisco Tárrega</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        4
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Jonatan Martinez - Saxofón</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Chamaleon </span>- Herbie Hancock</p>
-                        <p class="mb-0 text-white detalle">Bajo: Profesor Miguel Ceballos - Saxofón Alto: Profesor Isak Choque</p>
-                        <p class="mb-0 text-white detalle">Guitarra Electrica: Vicente Pizarro - Teclado: Stefano Pizarro</p>
-                        <p class="mb-0 text-white detalle">Trompeta: Invitado Especial Francisco Castillo</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        5
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Antonella Silva - Canto</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Poca fé </span>- Cami</p>
-                        <p class="mb-0 text-white detalle">Piano: Profesor Isak Choque - Bajo: Profesora Marisol Cartagena</p>
-                        <p class="mb-0 text-white detalle">Bateria: Profesor Agustin Cuevas</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        6
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">David Valdivia - Piano</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Largo from "Simphony 9 The New World" </span>- Antonin Dvorak</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        7
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">William Martinez - Guitarra</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Y volveré </span>- Los Ángeles Negros</p>
-                        <p class="mb-0 text-white detalle">Teclado: Cristobal Jorquera - Bajo: Sebastian Carriel</p>
-                        <p class="mb-0 text-white detalle">Bateria: Profesor Agustin Cuevas - Voz: Invitada Especial Dolly Pasten</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        8
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">                        
-                        <p class="fw-bold text-warning mb-1">Cuerdas CAM y coro Voces del Desierto</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Oid un son en alta esfera </span>- Felix Mendelssohn /Charles Wesley</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Noche de Paz </span>- Franz Gruber</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Con Guirnaldas y con Flores </span>- Adaptacion Villancicos tradicional ingles - Arreglos David S. Acevedo</p>
-                        <p class="mb-0 text-white detalle">Violin 1: Pamela Sossa - Violin 2: Julieta Jorquera - Violoncello: Profesora Tania Reyes</p>
-                        <p class="mb-0 text-white detalle">Director Coral: Gilberto Hinestroza</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        9
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Stefano Pizarro - Piano</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Estudio N°20 Czerny </span>- Carl Czerny</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">What a Wonderful World </span>- Louis Armstrong</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        10
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Oro Saavedra - Piano</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">El Comediante </span>- Scott Joplin</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">El Lago de los Cisnes </span>- Piotr Ilich Tchaikovsky</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Las Ondas del Danubio </span>- Jan Ivanovich</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        11
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Sebastian Carriel - Guitarra</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">11 y 6 </span>- Fito Paez</p>
-                        <p class="mb-0 text-white detalle">Bajo: Vicente Pizarro - Piano: Profesor Isak Choque</p>
-                        <p class="mb-0 text-white detalle">Bateria: Profesor Agustin Cuevas - Voz: Invitada Especial Jona Escobar</p>
-                    </div>
-                </div>
-            </li>
-            <li class="list-group-item bg-dark text-white border border-white" style="border-width: 3px;">
-                <div class="row align-items-center">
-                    <!-- Columna para el número -->
-                    <div class="col-2 col-md-1 text-center text-warning fw-bold border-end border-white numero">
-                        12
-                    </div>
-                    <!-- Columna para la información -->
-                    <div class="col-10 col-md-11">
-                        <p class="fw-bold text-warning mb-1">Elisa Leyton - Batería</p>
-                        <p class="mb-0 text-white detalle"><span class="text-white fw-bold">Seven Nation Army </span>- The White Stripes</p>
-                        <p class="mb-0 text-white detalle">Bajo: Profesor Agustin Cuevas - Guitarra Electrica: Profesor Isak Choque</p>
-                        <p class="mb-0 text-white detalle">Voz: Profesora Marisol Cartagena</p>
-                    </div>
-                </div>
-            </li>
+
+        <div class="staff-divider" aria-hidden="true"><span>♪</span></div>
+
+        <section class="event-details" aria-label="Datos de la gala">
+          <div class="event-detail">
+            <span class="detail-icon" aria-hidden="true">◷</span>
+            <div><span class="detail-label">Cuándo</span><time datetime="2026-12-19T19:00:00-03:00"><strong>Sábado 19 de diciembre de 2026</strong><span>19:00 horas</span></time></div>
+          </div>
+          <div class="event-detail">
+            <span class="detail-icon" aria-hidden="true">⌖</span>
+            <div><span class="detail-label">Dónde</span><strong>Auditorio del Liceo Artístico</strong><span>Barros Arana 2201, Arica</span></div>
+          </div>
+        </section>
+
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#programa">Conocer la programación <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-outline-light" href="https://www.google.com/maps/search/?api=1&amp;query=Auditorio+Liceo+Artistico%2C+Barros+Arana+2201%2C+Arica%2C+Chile" target="_blank" rel="noopener noreferrer">Cómo llegar <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom" aria-hidden="true"><span></span></div>
+    </section>
+
+    <section class="program-section" id="programa" aria-labelledby="program-title">
+      <svg class="score-decoration score-left" viewBox="0 0 300 430" aria-hidden="true">
+        <g fill="none" stroke="#f4ae3f" stroke-width="1.5">
+          <path d="M20 88H280M20 102H280M20 116H280M20 130H280M20 144H280"/>
+          <path d="M20 268H280M20 282H280M20 296H280M20 310H280M20 324H280"/>
+          <path d="M82 119V69M151 137V81M218 102V56M100 297V246M174 282V231M237 311V261" stroke-width="2"/>
+          <path d="M218 56c18 4 27 10 32 17M237 261c17 3 24 9 29 16" stroke-width="3"/>
+        </g>
+        <g fill="#f4ae3f">
+          <ellipse cx="82" cy="119" rx="8" ry="5" transform="rotate(-18 82 119)"/>
+          <ellipse cx="151" cy="137" rx="8" ry="5" transform="rotate(-18 151 137)"/>
+          <ellipse cx="218" cy="102" rx="8" ry="5" transform="rotate(-18 218 102)"/>
+          <ellipse cx="100" cy="297" rx="8" ry="5" transform="rotate(-18 100 297)"/>
+          <ellipse cx="174" cy="282" rx="8" ry="5" transform="rotate(-18 174 282)"/>
+          <ellipse cx="237" cy="311" rx="8" ry="5" transform="rotate(-18 237 311)"/>
+        </g>
+      </svg>
+      <svg class="score-decoration score-right" viewBox="0 0 300 430" aria-hidden="true">
+        <g fill="none" stroke="#f4ae3f" stroke-width="1.5">
+          <path d="M20 88H280M20 102H280M20 116H280M20 130H280M20 144H280"/>
+          <path d="M20 268H280M20 282H280M20 296H280M20 310H280M20 324H280"/>
+          <path d="M64 137V88M128 106V56M195 130V80M80 310V261M145 289V239M220 303V254" stroke-width="2"/>
+          <path d="M64 88c14 2 22 7 27 15M80 261c14 2 22 8 27 15M220 254c17 3 25 9 30 17" stroke-width="3"/>
+        </g>
+        <g fill="#f4ae3f">
+          <ellipse cx="64" cy="137" rx="8" ry="5" transform="rotate(-18 64 137)"/>
+          <ellipse cx="128" cy="106" rx="8" ry="5" transform="rotate(-18 128 106)"/>
+          <ellipse cx="195" cy="130" rx="8" ry="5" transform="rotate(-18 195 130)"/>
+          <ellipse cx="80" cy="310" rx="8" ry="5" transform="rotate(-18 80 310)"/>
+          <ellipse cx="145" cy="289" rx="8" ry="5" transform="rotate(-18 145 289)"/>
+          <ellipse cx="220" cy="303" rx="8" ry="5" transform="rotate(-18 220 303)"/>
+        </g>
+      </svg>
+      <div class="container">
+        <div class="section-heading text-center">
+          <p class="eyebrow">Gala 2026</p>
+          <h2 id="program-title">La programación</h2>
+          <p>Descubre las presentaciones y a quienes darán vida a esta noche musical.</p>
+        </div>
+        <ul class="list-group program-list" id="listaPrograma">
+          <!-- JS genera el contenido -->
         </ul>
-    </main>
-    <footer class="bg-dark text-white text-center py-3">
-        <p>&copy; 2024 Escuela de Musica CAM - Todos los derechos reservados.</p>
-    </footer>
-    <!-- jQuery Local -->
-    <script src="js/jquery-3.6.4.min.js"></script>
+      </div>
+    </section>
+  </main>
 
-    <!-- Bootstrap JS Local -->
-    <script src="js/bootstrap.bundle.min.js"></script>
+  <footer class="site-footer text-center">
+    <img src="img/logocam.jpg" alt="" class="footer-logo">
+    <p class="mb-1">Escuela de Música CAM</p>
+    <p class="social-heading">Síguenos en nuestras redes sociales</p>
+    <nav class="social-links" aria-label="Redes sociales de la Escuela de Música CAM">
+      <a href="https://www.facebook.com/cam.arica.31" target="_blank" rel="noopener noreferrer" aria-label="Facebook de la Escuela de Música CAM">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.6-1.5h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.3v3.2h2.8V21h3.4Z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.instagram.com/cam_arica/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de la Escuela de Música CAM">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.5" cy="6.8" r="1"/></svg>
+        <span>Instagram</span>
+      </a>
+    </nav>
+    <small>Gala Artística de Música Docta · 2026</small>
+  </footer>
 
-    <script>
-        $(document).ready(function () {
-            $(".list-group-item").on("click", function () {
-                // Alternar entre mostrar y ocultar el detalle con efecto suave
-                $(this).find(".detalle").stop(true, true).slideToggle();
-            });
-        });
-    </script>
+  <dialog class="presentation-dialog" id="modalPresentacion" aria-labelledby="modalTitulo">
+    <div class="presentation-modal">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitulo"></h2>
+        <button type="button" class="btn-close btn-close-white" id="cerrarModal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        <img id="modalImagen" class="img-fluid rounded mb-3 d-none imagen-modal" alt="" loading="lazy">
+        <div id="modalContenido"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/app2.js"></script>
 </body>
 </html>
