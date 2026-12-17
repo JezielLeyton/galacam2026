@@ -50,3 +50,9 @@ Para actualizar las presentaciones, edita el arreglo `presentaciones` en `js/dat
 
 - Facebook: <https://www.facebook.com/cam.arica.31>
 - Instagram: <https://www.instagram.com/cam_arica/>
+
+## Diseño y desarrollo
+
+**Diseñador:** Jeziel Leyton Morales  
+**Profesión:** Analista de Sistemas  
+**Correo:** <jeziel.leyton@gmail.com>
